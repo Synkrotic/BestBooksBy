@@ -1,0 +1,184 @@
+:root {
+    --dark-coffee: #352208;
+    --saddle: #795422;
+    --soft-fawn: #E1BB80;
+    --blue-slate: #646881;
+    --vanilla: #f8efd7;
+    --black: #1c1c1c;
+}
+
+/* Fonts */
+@font-face {
+    font-family: "Alex";
+    src: url("resources/fonts/Alex.ttf");
+}
+@font-face {
+    font-family: "Icons";
+    src: url("resources/fonts/Material\ Icons\ 400.ttf");
+}
+
+/* Cursors */
+html {
+    cursor: url("https://cdn.custom-cursor.com/db/15142/32/color-spice-cursor.png"), default !important;
+}
+button:hover {
+    cursor: url("https://cdn.custom-cursor.com/db/15141/32/color-spice-pointer.png"), pointer !important;
+}
+
+/* Setup */
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    background-color: var(--soft-fawn);
+}
+
+/* Buttons */
+.fancy-button {
+    --corner-size: 10px;
+    clip-path: polygon(
+        calc(-1 * var(--corner-size)) calc(-1 * var(--corner-size)),
+            var(--corner-size) calc(-1 * var(--corner-size)),
+            var(--corner-size) 0%,
+        calc(100% - var(--corner-size)) 0%,
+        calc(100% - var(--corner-size)) calc(-1 * var(--corner-size)),
+        calc(100% + var(--corner-size)) calc(-1 * var(--corner-size)),
+        calc(100% + var(--corner-size)) var(--corner-size),
+            100% var(--corner-size),
+            100% calc(100% - var(--corner-size)),
+        calc(100% + var(--corner-size)) calc(100% - var(--corner-size)),
+        calc(100% + var(--corner-size)) calc(100% + var(--corner-size)),
+        calc(100% - var(--corner-size)) calc(100% + var(--corner-size)),
+        calc(100% - var(--corner-size)) 100%,
+        var(--corner-size) 100%,
+        var(--corner-size) calc(100% + var(--corner-size)),
+        calc(-1 * var(--corner-size)) calc(100% + var(--corner-size)),
+        calc(-1 * var(--corner-size)) calc(100% - var(--corner-size)),
+            0% calc(100% - var(--corner-size)),
+            0% var(--corner-size),
+        calc(-1 * var(--corner-size)) var(--corner-size)
+    );
+
+    outline: 0px solid transparent;
+    outline-offset: 0;
+    transition: 200ms;
+}
+.fancy-button:hover {
+    outline: var(--saddle) 4px solid;
+    outline-offset: 5px;
+    transition: 500ms;
+}
+
+
+/* Icons */
+.icon { 
+    font-family: "Icons";
+    aspect-ratio: 1 / 1;
+}
+.icon-36 {
+    font-size: 36px;
+}
+
+
+/* Header */
+header {
+    height: 10vh;
+    width: 100vw;
+    background-color: #352208;
+    border-radius: 0px 0px 24px 24px;
+
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+header #header-title {
+    color: var(--vanilla);
+    font-family: "Alex";
+    margin-left: 3vw;
+}
+.header-button {
+    border: unset;
+
+    background-color: transparent;
+    color: var(--soft-fawn);
+    margin-left: 1vw;
+    padding: 4px;
+    height: 6vh;
+    aspect-ratio: 1 / 1;
+    border-radius: 8px;
+}
+#action-container {
+    padding: 12px;
+    margin-right: 2vw;
+}
+
+/* Spotlight */
+#spotlight {
+    all: unset;
+
+    height: 7vh;
+    width: 50vw;
+
+    position: fixed;
+    top: 50%;
+    right: 50%;
+    transform: translate(50%, -50%);
+
+    box-shadow: black 0px 0px 20px;
+    border-radius: 25px;
+
+    border: 3px solid var(--dark-coffee);
+    background-color: var(--vanilla);
+
+    transition: 5s;
+}
+#spotlight::-webkit-scrollbar {
+    display: none;
+}
+#spotlight_dialog::backdrop {
+  background-color: var(--black);
+  opacity: 0.6;
+  backdrop-filter: brightness(80%) contrast(150%) saturate(120%);
+}
+
+
+
+
+
+
+
+
+@media (width < 768px) {
+    :root { --isPhone: 1; }
+    header { justify-content: center; }
+}
+
+
+
+
+
+
+
+
+/* Games
+Speel je Fortnite?
+Heb je ooit Minecraft gespeeld?
+Welke games speel je?
+
+
+Heb je een computer?
+Op welk device speel je deze spellen?
+
+
+Gebruik je een controller?
+Welke input?
+
+
+Speel je al langer dan 5 jaar?
+Hoelang speel je dit spel al? */
