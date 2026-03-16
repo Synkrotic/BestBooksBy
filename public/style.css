@@ -10,7 +10,7 @@
 /* Fonts */
 @font-face {
     font-family: "Alex";
-    src: url("resources/fonts/Alex.ttf");
+    src: url("../resources/fonts/Alex.ttf");
 }
 @font-face {
     font-family: "Icons";
